@@ -98,7 +98,7 @@ const Home: React.FC = () => {
   const defaultContent = languageMap.en as HomeContent;
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  const pageContent = useMemo(() => {
+  const pageContent = useMemo<HomeContent>(() => {
     return languageMap[currentLanguage?.code as keyof typeof languageMap] || defaultContent;
   }, [currentLanguage?.code]);
 
@@ -154,7 +154,7 @@ const Home: React.FC = () => {
   };
 
   // Media assets
-  const mediaAssets = {
+  const mediaAssets: Record<string, string> = {
     slide1: "https://www.delvedatabase.org/uploads/content-blocks/delve-hero2_200624_195758.jpg",
     slide2: "https://www.delvedatabase.org/uploads/content-blocks/Pauline-Mundia-ASM-challenges_2024-10-18-132945_mjbh.jpg",
     slide3: "https://www.delvedatabase.org/uploads/content-blocks/Cover-SoS.PNG",

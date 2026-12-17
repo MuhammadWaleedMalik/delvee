@@ -21,7 +21,7 @@ const CodeOptimizer2D = () => {
     }, 1500);
   };
 
-  const optimizeCodeLogic = (code) => {
+  const optimizeCodeLogic = (code: string) => {
     // This is a simplified example - in a real app, this would use more advanced techniques
     
     // Example optimizations:

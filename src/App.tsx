@@ -5,30 +5,30 @@ import { LanguageProvider } from './contexts/LanguageContext';
 import Header from './components/Layout/Header';
 import Footer from './components/Layout/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Privacy from './pages/Privacy';
-import Blog from './pages/Blog';
-import Contact from './pages/Contact';
-import Cookies from './pages/Cookies';
-import Terms from './pages/Terms';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Privacy from './views/Privacy';
+import Blog from './views/Blog';
+import Contact from './views/Contact';
+import Cookies from './views/Cookies';
+import Terms from './views/Terms';
 
-import FAQs from './pages/Faqs';
+import FAQs from './views/Faqs';
 
 
-import Accessanduse from './pages/Accessanduse';
-import Team from './pages/Teams';
+import Accessanduse from './views/Accessanduse';
+import Team from './views/Teams';
 
-import Donate from './pages/Donate';
-import Make2D from './pages/Features/Make2D';
-import Make3D from './pages/Features/Make3D';
-import CodeOptimizer2D from './pages/Features/CodeOptimizer2D';
-import CodeOptimizer3D from './pages/Features/CodeOptimizer3D';
-import GamePosterGenerator from './pages/Features/GamePosterGenerator';
-import Services from './pages/Services';
-import Media from './pages/Media';
-import Home from './pages/Home';
+import Donate from './views/Donate';
+import Make2D from './views/Features/Make2D';
+import Make3D from './views/Features/Make3D';
+import CodeOptimizer2D from './views/Features/CodeOptimizer2D';
+import CodeOptimizer3D from './views/Features/CodeOptimizer3D';
+import GamePosterGenerator from './views/Features/GamePosterGenerator';
+import Services from './views/Services';
+import Media from './views/Media';
+import Home from './views/Home';
 
 
 

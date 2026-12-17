@@ -19,9 +19,9 @@ const languageMap = {
 
 const Team = () => {
   const { currentLanguage } = useLanguage();
-  const pageContent = languageMap[currentLanguage?.code] || languageMap.en;
+  const pageContent = languageMap[currentLanguage?.code as keyof typeof languageMap] || languageMap.en;
 
-  const processText = (text) => {
+  const processText = (text?: string) => {
     if (typeof text !== 'string' || text == null) {
       console.warn('processText received invalid text:', text);
       return text || '';

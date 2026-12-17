@@ -5,8 +5,8 @@ import { Image, Download, RefreshCw} from 'react-feather';
 const GamePosterGenerator = () => {
   const [prompt, setPrompt] = useState('');
   const [isGenerating, setIsGenerating] = useState(false);
-  const [posterData, setPosterData] = useState(null);
-  const canvasRef = useRef(null);
+  const [posterData, setPosterData] = useState<string | null>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
 
   const generatePoster = () => {
     if (!prompt.trim()) return;
@@ -22,7 +22,8 @@ const GamePosterGenerator = () => {
 
   const createPosterImage = () => {
     const canvas = canvasRef.current;
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx) return;
     
     // Clear canvas
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -86,7 +87,7 @@ const GamePosterGenerator = () => {
     setPosterData(canvas.toDataURL('image/png'));
   };
 
-  const drawDecorativeElements = (ctx, width, height) => {
+  const drawDecorativeElements = (ctx: CanvasRenderingContext2D, width: number, height: number) => {
     // Draw some game-related decorative elements
     ctx.fillStyle = 'rgba(66, 153, 225, 0.1)';
     
@@ -125,7 +126,8 @@ const GamePosterGenerator = () => {
     setPosterData(null);
     setPrompt('');
     const canvas = canvasRef.current;
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx) return;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
   };
 
